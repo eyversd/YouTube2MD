@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./marca/logo.svg" alt="YouTube2MD" width="320">
+  <img src="./.github/banner-en.png" alt="YouTube2MD" width="100%">
 </p>
 
 <p align="center">
